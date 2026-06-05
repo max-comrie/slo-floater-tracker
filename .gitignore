@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# Generated demo artifacts
+outputs/
+
+# Never commit clinical/proprietary data or local experiment dumps
+data/
+*.h5
+*.hdf5
+*.nii
+*.dcm
+*.npy
+*.npz
+*.csv
+*.xlsx
+*.pptx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+!docs/*.png
